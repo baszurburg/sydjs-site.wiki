@@ -1,2 +1,2 @@
-Upgrade dependencies in the package.json
-Install keystone-rest - npm
+* Upgrade dependencies in the package.json
+* Install keystone-rest - npm
